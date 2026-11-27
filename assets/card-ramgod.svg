@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 220" role="img" aria-label="ramgod: runs Mixture-of-Experts LLMs bigger than your RAM on a Mac. gpt-oss-20b on an 8 GB M1: 3.66 tokens per second versus 0.72 for llama.cpp.">
+  <style>
+    svg { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .m { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  </style>
+  <rect x="1" y="1" width="598" height="218" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <text x="28" y="54" font-size="28" font-weight="700" fill="#e6edf3">ramgod</text>
+  <text x="28" y="88" font-size="15" fill="#9198a1">Runs Mixture-of-Experts LLMs bigger</text>
+  <text x="28" y="110" font-size="15" fill="#9198a1">than your RAM on a Mac by streaming</text>
+  <text x="28" y="132" font-size="15" fill="#9198a1">experts from the SSD as they're needed.</text>
+  <text class="m" x="28" y="190" font-size="12" fill="#6e7681" letter-spacing="1">C++ · LLAMA.CPP · APPLE SILICON</text>
+
+  <text class="m" x="368" y="52" font-size="11" fill="#6e7681" letter-spacing="1">GPT-OSS-20B · 8 GB M1</text>
+  <g class="m" font-size="11">
+    <text x="368" y="82" fill="#9198a1">llama.cpp</text>
+    <text x="572" y="82" fill="#9198a1" text-anchor="end">0.72 tok/s</text>
+    <text x="368" y="122" fill="#e6edf3">ramgod</text>
+    <text x="572" y="122" fill="#ff7a59" text-anchor="end">3.66 tok/s</text>
+  </g>
+  <rect x="368" y="90" width="204" height="10" rx="5" fill="#21262d"/>
+  <rect x="368" y="130" width="204" height="10" rx="5" fill="#21262d"/>
+  <rect x="368" y="90" height="10" rx="5" fill="#6e7681" width="40">
+    <animate attributeName="width" values="0;40;40;0" keyTimes="0;0.45;0.92;1" dur="7s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="368" y="130" height="10" rx="5" fill="#ff4d2e" width="204">
+    <animate attributeName="width" values="0;204;204;0" keyTimes="0;0.45;0.92;1" dur="7s" repeatCount="indefinite"/>
+  </rect>
+  <text x="368" y="186" font-size="30" font-weight="700" fill="#e6edf3">5.1×<tspan class="m" font-size="12" font-weight="400" fill="#6e7681" dx="8" letter-spacing="1">FASTER</tspan></text>
+</svg>

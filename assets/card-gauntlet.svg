@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 220" role="img" aria-label="Gauntlet: a population of AI coding agents that bid on tickets, review each other's work, go bankrupt, and evolve across generations.">
+  <style>
+    svg { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .m { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .st { fill: #484f58; animation: stage 4s steps(1) infinite; }
+    .s2 { animation-delay: 1s } .s3 { animation-delay: 2s } .s4 { animation-delay: 3s }
+    @keyframes stage { 0% { fill: #e6edf3 } 25% { fill: #484f58 } 100% { fill: #484f58 } }
+  </style>
+  <defs>
+    <g id="agent">
+      <rect x="-5" y="-14" width="10" height="10" rx="2"/>
+      <rect x="-8" y="-2" width="16" height="14" rx="3"/>
+      <rect x="-7" y="13" width="5" height="6"/>
+      <rect x="2" y="13" width="5" height="6"/>
+    </g>
+  </defs>
+  <rect x="1" y="1" width="598" height="218" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <text x="28" y="54" font-size="28" font-weight="700" fill="#e6edf3">Gauntlet</text>
+  <text x="28" y="88" font-size="15" fill="#9198a1">A population of AI coding agents that</text>
+  <text x="28" y="110" font-size="15" fill="#9198a1">bid on tickets, review each other's</text>
+  <text x="28" y="132" font-size="15" fill="#9198a1">work, go bankrupt, and evolve.</text>
+  <text class="m" x="28" y="190" font-size="12" fill="#6e7681" letter-spacing="1">GO · PYTHON · AGENT EVOLUTION</text>
+
+  <text class="m" x="368" y="52" font-size="11" fill="#6e7681" letter-spacing="1">POPULATION</text>
+  <g fill="#9198a1">
+    <use href="#agent" x="393" y="84"/>
+    <use href="#agent" x="444" y="84"/>
+    <use href="#agent" x="546" y="84"/>
+    <use href="#agent" x="393" y="132"/>
+    <use href="#agent" x="495" y="132"/>
+    <use href="#agent" x="546" y="132"/>
+  </g>
+  <!-- eliminated, then replaced by offspring -->
+  <g>
+    <use href="#agent" x="495" y="84"/>
+    <animate attributeName="fill" values="#9198a1;#9198a1;#f85149;#f85149;#ff7a59;#ff7a59;#9198a1" keyTimes="0;0.2;0.25;0.45;0.6;0.9;1" dur="8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="0;0.3;0.42;0.55;0.62;1" dur="8s" repeatCount="indefinite"/>
+  </g>
+  <g>
+    <use href="#agent" x="444" y="132"/>
+    <animate attributeName="fill" values="#9198a1;#9198a1;#f85149;#f85149;#ff7a59;#ff7a59;#9198a1" keyTimes="0;0.24;0.29;0.48;0.63;0.92;1" dur="8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;1;0;0;1;1" keyTimes="0;0.34;0.46;0.58;0.65;1" dur="8s" repeatCount="indefinite"/>
+  </g>
+  <g class="m" font-size="11" letter-spacing="1">
+    <text class="st" x="368" y="186">BID</text>
+    <text class="st s2" x="404" y="186">BUILD</text>
+    <text class="st s3" x="454" y="186">REVIEW</text>
+    <text class="st s4" x="512" y="186">EVOLVE</text>
+  </g>
+</svg>

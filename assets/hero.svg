@@ -69,7 +69,7 @@
   <text class="ln l1" x="672" y="118"><tspan class="k">G28</tspan>            <tspan class="c" x="832">; home all axes</tspan></text>
   <text class="ln l2" x="672" y="148"><tspan class="k">M104</tspan> S210      <tspan class="c" x="832">; warm up</tspan></text>
   <text class="ln l3" x="672" y="178"><tspan class="k">G1</tspan> X70 E0.4    <tspan class="c" x="832">; build: apps people use</tspan></text>
-  <text class="ln l4" x="672" y="208"><tspan class="k">G1</tspan> X245 E1.1   <tspan class="c" x="832">; build: models that explain</tspan></text>
+  <text class="ln l4" x="672" y="208"><tspan class="k">G1</tspan> X245 E1.1   <tspan class="c" x="832">; build: big models, small Macs</tspan></text>
   <text class="ln l5" x="672" y="238"><tspan class="k">G1</tspan> X420 E1.9   <tspan class="c" x="832">; build: guardrails for machines</tspan></text>
   <text class="ln l6" x="672" y="268"><tspan class="k">M117</tspan> <tspan fill="#3fb950">CS @ UMich-Dearborn</tspan></text>
   <text class="ln l7" x="672" y="298"><tspan class="k">M400</tspan>           <tspan class="c" x="832">; wait for idle (never)</tspan><tspan class="cur" fill="#e6edf3"> ▍</tspan></text>

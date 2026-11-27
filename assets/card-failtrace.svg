@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 220" role="img" aria-label="FailTrace: paste a failed GitHub Actions run and get the failing step, the error from the logs, and a local repro in Docker.">
+  <style>
+    svg { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .m { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .ln { opacity: 0; animation-duration: 8s; animation-iteration-count: infinite; }
+    .a { animation-name: a } .b { animation-name: b } .c { animation-name: c } .d { animation-name: d } .e { animation-name: e }
+    @keyframes a { 0%,2%  { opacity: 0 } 4%,92%  { opacity: 1 } 96%,100% { opacity: 0 } }
+    @keyframes b { 0%,12% { opacity: 0 } 14%,92% { opacity: 1 } 96%,100% { opacity: 0 } }
+    @keyframes c { 0%,20% { opacity: 0 } 22%,92% { opacity: 1 } 96%,100% { opacity: 0 } }
+    @keyframes d { 0%,30% { opacity: 0 } 32%,92% { opacity: 1 } 96%,100% { opacity: 0 } }
+    @keyframes e { 0%,52% { opacity: 0 } 55%,92% { opacity: 1 } 96%,100% { opacity: 0 } }
+  </style>
+  <rect x="1" y="1" width="598" height="218" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <text x="28" y="54" font-size="28" font-weight="700" fill="#e6edf3">FailTrace</text>
+  <text x="28" y="88" font-size="15" fill="#9198a1">Paste a failed GitHub Actions run;</text>
+  <text x="28" y="110" font-size="15" fill="#9198a1">get the step that broke, the error</text>
+  <text x="28" y="132" font-size="15" fill="#9198a1">from the logs, and a repro in Docker.</text>
+  <text class="m" x="28" y="190" font-size="12" fill="#6e7681" letter-spacing="1">GO · CLI · GITHUB ACTIONS</text>
+
+  <rect x="368" y="36" width="204" height="130" rx="8" fill="#010409" stroke="#21262d"/>
+  <g class="m" font-size="11">
+    <text class="ln a" x="378" y="58" fill="#e6edf3"><tspan fill="#6e7681">$</tspan> failtrace repro</text>
+    <text class="ln b" x="378" y="84" fill="#9198a1"><tspan fill="#3fb950">✓</tspan> 5  make</text>
+    <text class="ln c" x="378" y="104" fill="#9198a1"><tspan fill="#3fb950">✓</tspan> 6  go test</text>
+    <text class="ln d" x="378" y="124" fill="#e6edf3"><tspan fill="#f85149">✗</tspan> 7  make docs <tspan fill="#f85149">← here</tspan></text>
+    <text class="ln e" x="378" y="150" fill="#6e7681">exit 2 · same as CI</text>
+  </g>
+  <text class="m ln e" x="368" y="190" font-size="12" fill="#3fb950" font-weight="700">✓ REPRODUCED LOCALLY</text>
+</svg>

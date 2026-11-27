@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 220" role="img" aria-label="Ostinato: a free, private practice journal for musicians that times every piece separately, on iPhone, iPad and Apple Watch.">
+  <style>
+    svg { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .m { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  </style>
+  <rect x="1" y="1" width="598" height="218" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <text x="28" y="54" font-size="28" font-weight="700" fill="#e6edf3">Ostinato</text>
+  <text x="28" y="88" font-size="15" fill="#9198a1">A free, private practice journal for</text>
+  <text x="28" y="110" font-size="15" fill="#9198a1">musicians that times every piece</text>
+  <text x="28" y="132" font-size="15" fill="#9198a1">separately. iPhone, iPad and Watch.</text>
+  <text class="m" x="28" y="190" font-size="12" fill="#6e7681" letter-spacing="1">SWIFTUI · SWIFTDATA · WATCHOS</text>
+
+  <!-- metronome -->
+  <path d="M374,166 L434,166 L418,46 L390,46 Z" fill="#161b22" stroke="#30363d" stroke-width="2" stroke-linejoin="round"/>
+  <g stroke="#30363d" stroke-width="1.5">
+    <path d="M396,70 H412"/><path d="M398,90 H410"/><path d="M396,110 H412"/>
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="rotate" values="-24 404 150;24 404 150;-24 404 150" keyTimes="0;0.5;1" dur="1s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+    <path d="M404,150 V58" stroke="#e6edf3" stroke-width="2.5" stroke-linecap="round"/>
+    <rect x="396" y="78" width="16" height="12" rx="2" fill="#ff4d2e"/>
+  </g>
+  <circle cx="404" cy="150" r="4" fill="#6e7681"/>
+
+  <!-- session -->
+  <text class="m" x="456" y="52" font-size="11" fill="#6e7681" letter-spacing="1">TODAY</text>
+  <g class="m" font-size="12">
+    <text x="456" y="84" fill="#9198a1">scales</text>
+    <text x="572" y="84" fill="#9198a1" text-anchor="end">10m</text>
+    <text x="456" y="112" fill="#9198a1">étude</text>
+    <text x="572" y="112" fill="#9198a1" text-anchor="end">20m</text>
+    <text x="456" y="140" fill="#e6edf3">Chaconne</text>
+    <text x="572" y="140" fill="#ff7a59" text-anchor="end">30m</text>
+  </g>
+  <rect x="456" y="148" width="116" height="3" rx="1.5" fill="#21262d"/>
+  <rect x="456" y="148" height="3" rx="1.5" fill="#ff4d2e" width="0">
+    <animate attributeName="width" values="0;116" dur="10s" repeatCount="indefinite"/>
+  </rect>
+  <text class="m" x="456" y="186" font-size="11" fill="#6e7681" letter-spacing="1">♩ = 120</text>
+</svg>
