@@ -32,20 +32,12 @@ I like projects where software touches something physical or has to explain itse
 
 ## Toolchain
 
-```text
-languages   C++ · Go · Swift · Python · TypeScript · JavaScript · Java · C#
-apple       SwiftUI · SwiftData · watchOS · WidgetKit · App Intents
-web + app   Next.js · React Native · FastAPI · Firebase · Tailwind · Prisma
-llm + infra llama.cpp · Docker · GitHub Actions
-data        PostgreSQL · MySQL
-tools       Git · Figma
-learning    operating systems · cloud · system design at scale
-```
+<img src="assets/toolchain.svg" width="100%" alt="Toolchain. Languages: C++, Go, Swift, Python, TypeScript, JavaScript, Java, C#. Apple: SwiftUI, SwiftData, watchOS, WidgetKit, App Intents. Web and app: Next.js, React Native, FastAPI, Firebase, Tailwind, Prisma. LLM and infra: llama.cpp, Docker, GitHub Actions, MCP. Data: PostgreSQL, MySQL. Tools: Git, Xcode, Figma. Learning next: operating systems, cloud, system design at scale.">
 
 ## Send a command
 
 Open to collaborating on open-source work and odd software ideas, especially anything with a hardware edge.
 
-[LinkedIn](https://www.linkedin.com/in/riad-heydarzade-5949b7281/) · [Instagram](https://instagram.com/RI4D.H) · [riadh@umich.edu](mailto:riadh@umich.edu)
+[LinkedIn](https://www.linkedin.com/in/riad-heydarzade-5949b7281/) · [riadh@umich.edu](mailto:riadh@umich.edu)
 
 <sub>Every graphic on this page is a hand-written SVG living in this repo. No widgets, no trackers.</sub>

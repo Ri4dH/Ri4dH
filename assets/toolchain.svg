@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" role="img" aria-labelledby="t">
+  <title id="t">Toolchain. Languages: C++, Go, Swift, Python, TypeScript, JavaScript, Java, C#; Apple: SwiftUI, SwiftData, watchOS, WidgetKit, App Intents; Web + App: Next.js, React Native, FastAPI, Firebase, Tailwind, Prisma; Llm + Infra: llama.cpp, Docker, GitHub Actions, MCP; Data: PostgreSQL, MySQL; Tools: Git, Xcode, Figma; learning next: operating systems, cloud, system design at scale</title>
+  <style>
+    svg { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .hd { fill: #484f58; animation: hd 7.199999999999999s steps(1) infinite; }
+    .row { opacity: 0.6; animation: row 7.199999999999999s steps(1) infinite; }
+    @keyframes hd { 0% { fill: #ff4d2e } 16.67% { fill: #484f58 } 100% { fill: #484f58 } }
+    @keyframes row { 0% { opacity: 1 } 16.67% { opacity: 0.6 } 100% { opacity: 0.6 } }
+    .d0 { animation-delay: 0.0s }
+    .d1 { animation-delay: 1.2s }
+    .d2 { animation-delay: 2.4s }
+    .d3 { animation-delay: 3.6s }
+    .d4 { animation-delay: 4.8s }
+    .d5 { animation-delay: 6.0s }
+  </style>
+  <rect x="1" y="1" width="1198" height="478" rx="18" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <text x="40" y="54" font-size="13" fill="#6e7681" letter-spacing="1.5">LOADED TOOLS</text>
+  <text x="1160" y="54" font-size="13" fill="#6e7681" letter-spacing="1.5" text-anchor="end">6 HEADS · 28 MATERIALS</text>
+  <path d="M40 72H1160" stroke="#21262d"/>
+  <g class="row d0">
+    <text class="hd d0" x="40" y="117" font-size="15" font-weight="700">T0</text>
+    <text x="84" y="117" font-size="12" fill="#9198a1" letter-spacing="1.5">LANGUAGES</text>
+    <rect x="290" y="96" width="73" height="32" rx="16" fill="#161b22" stroke="#30363d"/>
+    <circle cx="308" cy="112" r="4.5" fill="#f34b7d"/>
+    <text x="321" y="117" font-size="14" fill="#e6edf3">C++</text>
+    <rect x="373" y="96" width="64" height="32" rx="16" fill="#161b22" stroke="#30363d"/>
+    <circle cx="391" cy="112" r="4.5" fill="#00add8"/>
+    <text x="404" y="117" font-size="14" fill="#e6edf3">Go</text>
+    <rect x="447" y="96" width="90" height="32" rx="16" fill="#161b22" stroke="#30363d"/>
+    <circle cx="465" cy="112" r="4.5" fill="#f05138"/>
+    <text x="478" y="117" font-size="14" fill="#e6edf3">Swift</text>
+    <rect x="547" y="96" width="99" height="32" rx="16" fill="#161b22" stroke="#30363d"/>
+    <circle cx="565" cy="112" r="4.5" fill="#3572a5"/>
+    <text x="578" y="117" font-size="14" fill="#e6edf3">Python</text>
+    <rect x="656" y="96" width="133" height="32" rx="16" fill="#161b22" stroke="#30363d"/>
+    <circle cx="674" cy="112" r="4.5" fill="#3178c6"/>
+    <text x="687" y="117" font-size="14" fill="#e6edf3">TypeScript</text>
+    <rect x="799" y="96" width="133" height="32" rx="16" fill="#161b22" stroke="#30363d"/>
+    <circle cx="817" cy="112" r="4.5" fill="#f1e05a"/>
+    <text x="830" y="117" font-size="14" fill="#e6edf3">JavaScript</text>
+    <rect x="942" y="96" width="81" height="32" rx="16" fill="#161b22" stroke="#30363d"/>
+    <circle cx="960" cy="112" r="4.5" fill="#b07219"/>
+    <text x="973" y="117" font-size="14" fill="#e6edf3">Java</text>
+    <rect x="1033" y="96" width="64" height="32" rx="16" fill="#161b22" stroke="#30363d"/>
+    <circle cx="1051" cy="112" r="4.5" fill="#178600"/>
+    <text x="1064" y="117" font-size="14" fill="#e6edf3">C#</text>
+  </g>
+  <g class="row d1">
+    <text class="hd d1" x="40" y="167" font-size="15" font-weight="700">T1</text>
+    <text x="84" y="167" font-size="12" fill="#9198a1" letter-spacing="1.5">APPLE</text>
+    <rect x="290" y="146" width="107" height="32" rx="16" fill="#161b22" stroke="#30363d"/>
+    <circle cx="308" cy="162" r="4.5" fill="#ff7a59"/>
+    <text x="321" y="167" font-size="14" fill="#e6edf3">SwiftUI</text>
+    <rect x="407" y="146" width="124" height="32" rx="16" fill="#161b22" stroke="#30363d"/>
+    <circle cx="425" cy="162" r="4.5" fill="#ff7a59"/>
+    <text x="438" y="167" font-size="14" fill="#e6edf3">SwiftData</text>
+    <rect x="542" y="146" width="107" height="32" rx="16" fill="#161b22" stroke="#30363d"/>
+    <circle cx="560" cy="162" r="4.5" fill="#ff7a59"/>
+    <text x="573" y="167" font-size="14" fill="#e6edf3">watchOS</text>
+    <rect x="659" y="146" width="124" height="32" rx="16" fill="#161b22" stroke="#30363d"/>
+    <circle cx="677" cy="162" r="4.5" fill="#ff7a59"/>
+    <text x="690" y="167" font-size="14" fill="#e6edf3">WidgetKit</text>
+    <rect x="793" y="146" width="142" height="32" rx="16" fill="#161b22" stroke="#30363d"/>
+    <circle cx="811" cy="162" r="4.5" fill="#ff7a59"/>
+    <text x="824" y="167" font-size="14" fill="#e6edf3">App Intents</text>
+  </g>
+  <g class="row d2">
+    <text class="hd d2" x="40" y="217" font-size="15" font-weight="700">T2</text>
+    <text x="84" y="217" font-size="12" fill="#9198a1" letter-spacing="1.5">WEB + APP</text>
+    <rect x="290" y="196" width="107" height="32" rx="16" fill="#161b22" stroke="#30363d"/>
+    <circle cx="308" cy="212" r="4.5" fill="#58a6ff"/>
+    <text x="321" y="217" font-size="14" fill="#e6edf3">Next.js</text>
+    <rect x="407" y="196" width="150" height="32" rx="16" fill="#161b22" stroke="#30363d"/>
+    <circle cx="425" cy="212" r="4.5" fill="#58a6ff"/>
+    <text x="438" y="217" font-size="14" fill="#e6edf3">React Native</text>
+    <rect x="567" y="196" width="107" height="32" rx="16" fill="#161b22" stroke="#30363d"/>
+    <circle cx="585" cy="212" r="4.5" fill="#58a6ff"/>
+    <text x="598" y="217" font-size="14" fill="#e6edf3">FastAPI</text>
+    <rect x="685" y="196" width="116" height="32" rx="16" fill="#161b22" stroke="#30363d"/>
+    <circle cx="703" cy="212" r="4.5" fill="#58a6ff"/>
+    <text x="716" y="217" font-size="14" fill="#e6edf3">Firebase</text>
+    <rect x="810" y="196" width="116" height="32" rx="16" fill="#161b22" stroke="#30363d"/>
+    <circle cx="828" cy="212" r="4.5" fill="#58a6ff"/>
+    <text x="841" y="217" font-size="14" fill="#e6edf3">Tailwind</text>
+    <rect x="936" y="196" width="99" height="32" rx="16" fill="#161b22" stroke="#30363d"/>
+    <circle cx="954" cy="212" r="4.5" fill="#58a6ff"/>
+    <text x="967" y="217" font-size="14" fill="#e6edf3">Prisma</text>
+  </g>
+  <g class="row d3">
+    <text class="hd d3" x="40" y="267" font-size="15" font-weight="700">T3</text>
+    <text x="84" y="267" font-size="12" fill="#9198a1" letter-spacing="1.5">LLM + INFRA</text>
+    <rect x="290" y="246" width="124" height="32" rx="16" fill="#161b22" stroke="#30363d"/>
+    <circle cx="308" cy="262" r="4.5" fill="#d29922"/>
+    <text x="321" y="267" font-size="14" fill="#e6edf3">llama.cpp</text>
+    <rect x="424" y="246" width="99" height="32" rx="16" fill="#161b22" stroke="#30363d"/>
+    <circle cx="442" cy="262" r="4.5" fill="#d29922"/>
+    <text x="455" y="267" font-size="14" fill="#e6edf3">Docker</text>
+    <rect x="533" y="246" width="167" height="32" rx="16" fill="#161b22" stroke="#30363d"/>
+    <circle cx="551" cy="262" r="4.5" fill="#d29922"/>
+    <text x="564" y="267" font-size="14" fill="#e6edf3">GitHub Actions</text>
+    <rect x="710" y="246" width="73" height="32" rx="16" fill="#161b22" stroke="#30363d"/>
+    <circle cx="728" cy="262" r="4.5" fill="#d29922"/>
+    <text x="741" y="267" font-size="14" fill="#e6edf3">MCP</text>
+  </g>
+  <g class="row d4">
+    <text class="hd d4" x="40" y="317" font-size="15" font-weight="700">T4</text>
+    <text x="84" y="317" font-size="12" fill="#9198a1" letter-spacing="1.5">DATA</text>
+    <rect x="290" y="296" width="133" height="32" rx="16" fill="#161b22" stroke="#30363d"/>
+    <circle cx="308" cy="312" r="4.5" fill="#3fb950"/>
+    <text x="321" y="317" font-size="14" fill="#e6edf3">PostgreSQL</text>
+    <rect x="433" y="296" width="90" height="32" rx="16" fill="#161b22" stroke="#30363d"/>
+    <circle cx="451" cy="312" r="4.5" fill="#3fb950"/>
+    <text x="464" y="317" font-size="14" fill="#e6edf3">MySQL</text>
+  </g>
+  <g class="row d5">
+    <text class="hd d5" x="40" y="367" font-size="15" font-weight="700">T5</text>
+    <text x="84" y="367" font-size="12" fill="#9198a1" letter-spacing="1.5">TOOLS</text>
+    <rect x="290" y="346" width="73" height="32" rx="16" fill="#161b22" stroke="#30363d"/>
+    <circle cx="308" cy="362" r="4.5" fill="#bc8cff"/>
+    <text x="321" y="367" font-size="14" fill="#e6edf3">Git</text>
+    <rect x="373" y="346" width="90" height="32" rx="16" fill="#161b22" stroke="#30363d"/>
+    <circle cx="391" cy="362" r="4.5" fill="#bc8cff"/>
+    <text x="404" y="367" font-size="14" fill="#e6edf3">Xcode</text>
+    <rect x="473" y="346" width="90" height="32" rx="16" fill="#161b22" stroke="#30363d"/>
+    <circle cx="491" cy="362" r="4.5" fill="#bc8cff"/>
+    <text x="504" y="367" font-size="14" fill="#e6edf3">Figma</text>
+  </g>
+  <path d="M40 392H1160" stroke="#30363d" stroke-dasharray="2 6"/>
+  <text x="40" y="427" font-size="15" font-weight="700" fill="#484f58">Q</text>
+  <text x="84" y="427" font-size="12" fill="#6e7681" letter-spacing="1.5">QUEUED NEXT</text>
+  <rect x="290" y="406" width="193" height="32" rx="16" fill="none" stroke="#30363d" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <circle cx="308" cy="422" r="4" fill="none" stroke="#6e7681" stroke-width="1.5"/>
+  <text x="321" y="427" font-size="14" fill="#6e7681">operating systems</text>
+  <rect x="493" y="406" width="90" height="32" rx="16" fill="none" stroke="#30363d" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <circle cx="511" cy="422" r="4" fill="none" stroke="#6e7681" stroke-width="1.5"/>
+  <text x="524" y="427" font-size="14" fill="#6e7681">cloud</text>
+  <rect x="593" y="406" width="236" height="32" rx="16" fill="none" stroke="#30363d" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <circle cx="611" cy="422" r="4" fill="none" stroke="#6e7681" stroke-width="1.5"/>
+  <text x="624" y="427" font-size="14" fill="#6e7681">system design at scale</text>
+</svg>
