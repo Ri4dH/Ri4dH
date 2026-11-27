@@ -19,6 +19,10 @@ I like projects where software touches something physical or has to explain itse
   <a href="https://github.com/Ri4dH/GcodeGuard"><img src="assets/card-gcodeguard.svg" width="49%" alt="GcodeGuard: a safety firewall between whatever drives your 3D printer and the printer itself."></a>
 </p>
 
+## Toolchain
+
+<img src="assets/toolchain.svg" width="100%" alt="Toolchain. Languages: C++, Go, Swift, Python, TypeScript, JavaScript, Java, C#. Apple: SwiftUI, SwiftData, watchOS, WidgetKit, App Intents. Web and app: Next.js, React Native, FastAPI, Firebase, Tailwind, Prisma. LLM and infra: llama.cpp, Docker, GitHub Actions, MCP. Data: PostgreSQL, MySQL. Tools: Git, Xcode, Figma. Learning next: operating systems, cloud, system design at scale.">
+
 ## Earlier prints
 
 | | |
@@ -29,10 +33,6 @@ I like projects where software touches something physical or has to explain itse
 | [**EcoTrack**](https://github.com/Ri4dH/EcoTrack) | Mobile carbon tracker. React Native and Firebase up front, a Fetch.ai agent doing the CO₂ math behind a FastAPI bridge. |
 | [**TruthVerifier**](https://github.com/Ri4dH/AI-Fact-Checker) | Chrome extension: highlight a claim on any page, get a Gemini-backed verdict with live sources. |
 | [**Meteor Madness**](https://github.com/Ri4dH/Meteor-Madness) | An Asteroids-style arcade shooter in C# and Windows Forms. |
-
-## Toolchain
-
-<img src="assets/toolchain.svg" width="100%" alt="Toolchain. Languages: C++, Go, Swift, Python, TypeScript, JavaScript, Java, C#. Apple: SwiftUI, SwiftData, watchOS, WidgetKit, App Intents. Web and app: Next.js, React Native, FastAPI, Firebase, Tailwind, Prisma. LLM and infra: llama.cpp, Docker, GitHub Actions, MCP. Data: PostgreSQL, MySQL. Tools: Git, Xcode, Figma. Learning next: operating systems, cloud, system design at scale.">
 
 ## Send a command
 
